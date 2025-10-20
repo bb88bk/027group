@@ -24,7 +24,7 @@ export default function App() {
     rebate: 0.35, // 返点比例%（手动）
     bonus: 344.8235, // 分红工资（手动）
   });
-
+  const SHOT_NAME = "group-dashboard.png";
   /* ========= 截图 ========= */
   const mainRef = useRef(null);
   const handleCapture = async () => {
@@ -37,7 +37,7 @@ export default function App() {
     });
     const a = document.createElement('a');
     a.href = canvas.toDataURL('image/png');
-    a.download = `screenshot-${Date.now()}.png`;
+    a.download = SHOT_NAME;
     a.click();
   };
 
@@ -200,3 +200,4 @@ export default function App() {
     </>
   );
 }
+
