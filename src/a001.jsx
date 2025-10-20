@@ -24,7 +24,7 @@ export default function App() {
     rebate: 0.35, // 返点比例%（手动）
     bonus: 344.8235, // 分红工资（手动）
   });
-  const SHOT_NAME = "group-dashboard.png";
+  const SHOT_NAME = 'Telegram:@bb88ba.png';
   /* ========= 截图 ========= */
   const mainRef = useRef(null);
   const handleCapture = async () => {
@@ -200,4 +200,5 @@ export default function App() {
     </>
   );
 }
+
 
